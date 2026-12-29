@@ -1,61 +1,50 @@
-### Hi there 👋
+# Omendra Singh Tomar
 
-<p align="center" >
-    <img width="200" >
-</p>
-<p align ="centre"> I'm Omendra Singh Tomar, a tech-savvy Computer Science Engineer with a knack for cracking codes in Java, AWS, AZURE, Docker, Kubernetes, and Terraform 
-  Let's team up to conquer challenges and create tech wonders! Ready to build the next big thing together? </p>
+Computer science engineer with a focus on DevOps and cloud. I started with Java and Selenium test automation. These days I mostly build Python tools around machine learning and LLMs.
 
+[LinkedIn](https://www.linkedin.com/in/omendra-singh-tomar-125886159/) · [X / Twitter](https://www.twitter.com/ostomar26) · [All repositories](https://github.com/omendra02?tab=repositories)
 
+## Projects
 
-<h1> Hello Fellow < Developers/ >! <img src = "https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width = 30px> </h1>
-<p align='center'>
-</p>
+### Machine learning and AI
 
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [mlops-thermal-plant](https://github.com/omendra02/mlops-thermal-plant) | Monitors a thermal power plant and flags unusual sensor readings. The plant data is simulated. | Python, MLflow, MQTT, Docker |
+| [mcp-reddit-digest](https://github.com/omendra02/mcp-reddit-digest) | Collects top Reddit posts on a topic, summarises them, and sends the digest to Slack as a PDF on a schedule. | Python, FastAPI, Azure OpenAI |
+| [Nomi_agent](https://github.com/omendra02/Nomi_agent) | A terminal assistant that chats, remembers your profile and keeps your task list. | Python, Azure OpenAI or Claude |
+| [ReflectAI](https://github.com/omendra02/ReflectAI) | A journal that reads the mood of each entry and gives feedback on it. | Python, Flask, SQLite, Azure OpenAI |
 
+### Web apps and tools
 
-[![Github](https://img.shields.io/github/followers/omendra02?label=Follow&style=social)](https://github.com/omendra02)
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [WarehouseIQ](https://github.com/omendra02/WarehouseIQ) | Tracks warehouse stock, bins and dispatches. | TypeScript, React, Flask |
+| [manga-pdf-converter](https://github.com/omendra02/manga-pdf-converter) | Turns CBZ comic files into PDFs, one at a time or a whole folder. | Python |
 
-<div size='20px'> Hi! My name is omendra. Thank You for taking the time to view my GitHub Profile :smile: 
-</div>
+### Test automation
 
-<h2> About Me </h2>
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [selenium-test-automation-framework](https://github.com/omendra02/selenium-test-automation-framework) | Browser tests for a web app, organised as page objects, with an Azure Pipelines file. | Java, Selenium, TestNG, Maven |
+| [Selenium_Automation](https://github.com/omendra02/Selenium_Automation) | Searches Amazon India for a phone, filters the results and adds one to the cart. | Java, Selenium |
 
+<details>
+<summary>College projects and practice</summary>
 
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [MinorProject-1](https://github.com/omendra02/MinorProject-1) | Plans fruit storage in a warehouse and finds routes through it with A* search. | Java |
+| [100-Days-of-Code](https://github.com/omendra02/100-Days-of-Code) | Data structure and algorithm problems, one folder per day. | Java |
 
-- 🔭 Exploring Java, Selenium, and DevOps tools!
+</details>
 
-- 🌱 Nurturing Java, Selenium, AWS & DevOps skills!
+<!-- To add a project, copy this line into one of the tables above:
+| [repo-name](https://github.com/omendra02/repo-name) | What it does, in one sentence. | Main tools |
+-->
 
-- 👯 Open to cosmic collaborations!
+## What I work with
 
-- 💬 Ask me about SQL, Java, AWS, Selenium, & DevOps!
-
-- ⚡ Fun fact: I debugged in zero gravity! 🚀  
-
-<h2> Skills <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 32px> </h2>
-<a href= https://github.com/omendra02?tab=repositories&q=&type=&language=java&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/java.svg'> </a>
-<a href= https://github.com/omendra02?tab=repositories&q=&type=&language=javascript&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/aws.svg'> </a>
-<a href= https://github.com/omendra02?tab=repositories&q=&type=&language=mysql&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/mysql.svg'> </a>
-<a href= https://github.com/omendra02?tab=repositories&q=&type=&language=jenkins&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/jenkins.svg'> </a>
-<a href= https://github.com/omendra02?tab=repositories&q=&type=&language=selenium&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/selenium.svg'> </a>
-
-
-
-<h2> Connect with me <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="100px"> </h2>
-<a href = 'https://www.linkedin.com/in/omendra-singh-tomar-125886159/'> <img width = '32px' align= 'center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/linked-in-alt.svg"/></a> 
-<a href = 'https://www.twitter.com/ostomar26'> <img width = '32px' align= 'center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/twitter.svg"/></a> 
-<a href = ''> <img width = '32px' align= 'center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/portfolio.png"/></a> 
-<a href = 'https://www.github.com/omendra02'> <img width = '32px' align= 'center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/github.svg"/></a>
-  
-<br>
-<br>
-  <br>
-  
-  <h2>omendra's GitHub Activity Graph</h2>
-
-| ![omendra's github stats](https://github-readme-stats.vercel.app/api?username=omendra02&show_icons=true&theme=tokyonight) | ![omendra GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=omendra02&theme=tokyonight) |
-| --- | --- |
-| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=omendra02&theme=tokyonight) | ![Github Stars](https://github-readme-stats.vercel.app/api?username=omendra02&show_icons=true&locale=en&count_private=true&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=tokyonight) |
-
-<br>
+- **Languages:** Python, Java, TypeScript, SQL
+- **Cloud and DevOps:** AWS, Azure, Docker, Kubernetes, Terraform, Jenkins
+- **Testing:** Selenium, TestNG
