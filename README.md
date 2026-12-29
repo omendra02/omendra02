@@ -26,7 +26,6 @@ Computer science engineer with a focus on DevOps and cloud. I started with Java 
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [selenium-test-automation-framework](https://github.com/omendra02/selenium-test-automation-framework) | Browser tests for a web app, organised as page objects, with an Azure Pipelines file. | Java, Selenium, TestNG, Maven |
 | [Selenium_Automation](https://github.com/omendra02/Selenium_Automation) | Searches Amazon India for a phone, filters the results and adds one to the cart. | Java, Selenium |
 
 <details>
