@@ -10,7 +10,7 @@ Computer science engineer with a focus on DevOps and cloud. I started with Java 
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [mlops-thermal-plant](https://github.com/omendra02/mlops-thermal-plant) | Monitors a thermal power plant and flags unusual sensor readings. The plant data is simulated. | Python, MLflow, MQTT, Docker |
+| [mlops-thermal-plant-2025](https://github.com/omendra02/mlops-thermal-plant-2025) | Monitors a thermal power plant and flags unusual sensor readings. The plant data is simulated. | Python, MLflow, MQTT, Docker |
 | [mcp-reddit-digest](https://github.com/omendra02/mcp-reddit-digest) | Collects top Reddit posts on a topic, summarises them, and sends the digest to Slack as a PDF on a schedule. | Python, FastAPI, Azure OpenAI |
 | [Nomi_agent](https://github.com/omendra02/Nomi_agent) | A terminal assistant that chats, remembers your profile and keeps your task list. | Python, Azure OpenAI or Claude |
 | [ReflectAI](https://github.com/omendra02/ReflectAI) | A journal that reads the mood of each entry and gives feedback on it. | Python, Flask, SQLite, Azure OpenAI |
